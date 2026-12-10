@@ -4,7 +4,7 @@ title:  "Setting up a robot learning system"
 date:   2026-12-05 12:35:13 +0530
 categories: jekyll update
 ---
-
+#### Code available [here](https://github.com/yash-kj/maniskill-behaviour-cloning)
 
 # 1. Introduction
 For the past couple of months I've been investigating and conducting experiments on various RL, Behaviour cloning algorithms. The goal then was to look at simple environment tasks like LundarLander, HalfCheetah and simple manipulation tasks like gym PushT and develop the breadth of my algorithmic toolbox. 
@@ -344,6 +344,7 @@ Just going by early reads and the limited literature survey I've done, ACT has e
 For my MLP if the past layer activations are 1024 dim, we would be multiplying this vector by a 1024 x chunk_size (assume action_dim=1) parameter matrix. Hence, for each timestep i (1<=i<=chunk_size), the output is the result of a completely different 1024 dim parameter vector. I believe such a situation would benefit a lot from shared parameters across timesteps.
 
 I'll write another post about how things pan out in regards to the above. For now I'll actively be seeking out guidance with respect to my work. If anyone finds this relevant to their own research, do contact me :)
+
 
 # References
 
